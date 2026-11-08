@@ -1,0 +1,18 @@
+[project]
+name = "pret-materiel"
+version = "0.6.0"
+description = "Prêt de matériel du labo, projet fil rouge du cours d'IA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+# Simple dossier de scripts, pas un paquet à installer
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

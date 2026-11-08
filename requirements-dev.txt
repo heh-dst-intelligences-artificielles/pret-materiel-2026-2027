@@ -1,0 +1,3 @@
+# Pour qui n'utilise pas uv : python -m pip install -r requirements-dev.txt
+# Garder en accord avec [dependency-groups] dans pyproject.toml
+pytest>=8

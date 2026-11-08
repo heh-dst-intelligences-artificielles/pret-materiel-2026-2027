@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Cache de la démo de recherche (slides/demos/recherche_docs.py)
+.vecteurs-docs.json
