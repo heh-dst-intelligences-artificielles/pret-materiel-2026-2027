@@ -28,7 +28,13 @@ python -m pytest
 ## Fichiers
 
 - `main.py` : le menu.
-- `outils.py` : tout le reste.
+- `donnees.py` : lecture et écriture de `prets.json`.
+- `dates.py` : conversions et calculs de dates.
+- `materiel.py` : recherche et disponibilité du matériel.
+- `prets.py` : création, retour et recherche des prêts.
+- `affichage.py` : affichage du matériel et des prêts.
+- `statistiques.py` : statistiques de l'application.
+- `outils.py` : interface historique regroupant les fonctions des modules.
 - `tests/` : les tests.
 - `pyproject.toml` et `uv.lock` : les dépendances pour uv ; `requirements-dev.txt` : les mêmes pour pip.
 - `tickets/` : les demandes du responsable du labo et des utilisateurs.
