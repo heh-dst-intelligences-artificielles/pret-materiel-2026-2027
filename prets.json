@@ -1,0 +1,404 @@
+{
+  "materiel": [
+    {
+      "code": "ARD-001",
+      "nom": "Arduino Uno R3",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-002",
+      "nom": "Arduino Uno R3",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-003",
+      "nom": "Arduino Uno R3",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-004",
+      "nom": "Arduino Uno R3",
+      "categorie": "arduino",
+      "etat": "casse"
+    },
+    {
+      "code": "ARD-005",
+      "nom": "Arduino Nano Every",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-006",
+      "nom": "Arduino Nano Every",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-010",
+      "nom": "Arduino Nano 33 IoT",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "ARD-042",
+      "nom": "Arduino Mega 2560 avec shield moteurs",
+      "categorie": "arduino",
+      "etat": "ok"
+    },
+    {
+      "code": "CAP-001",
+      "nom": "Capteur de température DHT22",
+      "categorie": "capteur",
+      "etat": "ok"
+    },
+    {
+      "code": "CAP-002",
+      "nom": "Capteur de température DHT22",
+      "categorie": "capteur",
+      "etat": "ok"
+    },
+    {
+      "code": "CAP-003",
+      "nom": "Capteur à ultrasons HC-SR04",
+      "categorie": "capteur",
+      "etat": "ok"
+    },
+    {
+      "code": "CAP-004",
+      "nom": "Capteur à ultrasons HC-SR04",
+      "categorie": "capteur",
+      "etat": "ok"
+    },
+    {
+      "code": "CAP-005",
+      "nom": "Module accéléromètre MPU-6050",
+      "categorie": "capteur",
+      "etat": "ok"
+    },
+    {
+      "code": "CAB-001",
+      "nom": "Câble USB-B 1 m",
+      "categorie": "cable",
+      "etat": "ok"
+    },
+    {
+      "code": "CAB-002",
+      "nom": "Câble USB-B 1 m",
+      "categorie": "cable",
+      "etat": "ok"
+    },
+    {
+      "code": "CAB-003",
+      "nom": "Câble USB-C 1 m",
+      "categorie": "cable",
+      "etat": "ok"
+    },
+    {
+      "code": "CAB-004",
+      "nom": "Câble USB-C 1 m",
+      "categorie": "cable",
+      "etat": "casse"
+    },
+    {
+      "code": "CAB-005",
+      "nom": "Lot de 40 câbles de prototypage",
+      "categorie": "cable",
+      "etat": "ok"
+    },
+    {
+      "code": "CAB-006",
+      "nom": "Lot de 40 câbles de prototypage",
+      "categorie": "cable",
+      "etat": "ok"
+    },
+    {
+      "code": "OUT-001",
+      "nom": "Fer à souder",
+      "categorie": "outil",
+      "etat": "ok"
+    },
+    {
+      "code": "OUT-002",
+      "nom": "Multimètre",
+      "categorie": "outil",
+      "etat": "ok"
+    },
+    {
+      "code": "OUT-003",
+      "nom": "Multimètre",
+      "categorie": "outil",
+      "etat": "ok"
+    },
+    {
+      "code": "OUT-004",
+      "nom": "Alimentation de laboratoire 30 V",
+      "categorie": "outil",
+      "etat": "ok"
+    }
+  ],
+  "prets": [
+    {
+      "id": 1,
+      "code": "ARD-001",
+      "matricule": "X26-0101",
+      "emprunteur": "Ada Exemple",
+      "date_pret": "2026-09-28",
+      "date_retour_prevue": "2026-10-12",
+      "rendu": true,
+      "date_rendu": "2026-10-09"
+    },
+    {
+      "id": 2,
+      "code": "CAB-001",
+      "matricule": "X26-0101",
+      "emprunteur": "Ada Exemple",
+      "date_pret": "2026-09-28",
+      "date_retour_prevue": "2026-10-05",
+      "rendu": true,
+      "date_rendu": "2026-10-09"
+    },
+    {
+      "id": 3,
+      "code": "ARD-004",
+      "matricule": "X26-0117",
+      "emprunteur": "Bob Fictif",
+      "date_pret": "2026-10-05",
+      "date_retour_prevue": "2026-10-19",
+      "rendu": true,
+      "date_rendu": "2026-10-16"
+    },
+    {
+      "id": 4,
+      "code": "OUT-001",
+      "matricule": "X26-0123",
+      "emprunteur": "Chloé Démo",
+      "date_pret": "2026-10-07",
+      "date_retour_prevue": "2026-10-12",
+      "rendu": true,
+      "date_rendu": "2026-10-12"
+    },
+    {
+      "id": 5,
+      "code": "CAP-003",
+      "matricule": "X26-0142",
+      "emprunteur": "Dan Testeur",
+      "date_pret": "2026-10-12",
+      "date_retour_prevue": "2026-10-26",
+      "rendu": true,
+      "date_rendu": "2026-10-23"
+    },
+    {
+      "id": 6,
+      "code": "CAB-004",
+      "matricule": "X26-0142",
+      "emprunteur": "Dan Testeur",
+      "date_pret": "2026-10-12",
+      "date_retour_prevue": "2026-10-19",
+      "rendu": true,
+      "date_rendu": "2026-10-26"
+    },
+    {
+      "id": 7,
+      "code": "ARD-002",
+      "matricule": "X26-0117",
+      "emprunteur": "Bob Fictif",
+      "date_pret": "2026-10-19",
+      "date_retour_prevue": "2026-11-02",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 8,
+      "code": "CAB-002",
+      "matricule": "X26-0117",
+      "emprunteur": "Bob Fictif",
+      "date_pret": "2026-10-19",
+      "date_retour_prevue": "2026-10-26",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 9,
+      "code": "CAP-001",
+      "matricule": "X26-0158",
+      "emprunteur": "Ève Imaginaire",
+      "date_pret": "2026-10-21",
+      "date_retour_prevue": "2026-11-04",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 10,
+      "code": "OUT-002",
+      "matricule": "X26-0123",
+      "emprunteur": "Chloé Démo",
+      "date_pret": "2026-10-26",
+      "date_retour_prevue": "2026-10-29",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 11,
+      "code": "ARD-005",
+      "matricule": "X26-0163",
+      "emprunteur": "Félix Inventé",
+      "date_pret": "2026-10-28",
+      "date_retour_prevue": "2026-11-11",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 12,
+      "code": "CAB-005",
+      "matricule": "X26-0163",
+      "emprunteur": "Félix Inventé",
+      "date_pret": "2026-10-28",
+      "date_retour_prevue": "2026-11-04",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 13,
+      "code": "ARD-010",
+      "matricule": "X26-0170",
+      "emprunteur": "Gaby Fictive",
+      "date_pret": "2026-10-27",
+      "date_retour_prevue": "2026-11-10",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 14,
+      "code": "CAP-005",
+      "matricule": "X26-0101",
+      "emprunteur": "Ada Exemple",
+      "date_pret": "2026-10-27",
+      "date_retour_prevue": "2026-11-10",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 15,
+      "code": "OUT-004",
+      "matricule": "X26-0188",
+      "emprunteur": "Hugo Pseudo",
+      "date_pret": "2026-10-28",
+      "date_retour_prevue": "2026-11-02",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 16,
+      "code": "ARD-003",
+      "matricule": "X26-0158",
+      "emprunteur": "Ève Imaginaire",
+      "date_pret": "2026-11-04",
+      "date_retour_prevue": "2026-11-18",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 17,
+      "code": "CAP-002",
+      "matricule": "X26-0188",
+      "emprunteur": "Hugo Pseudo",
+      "date_pret": "2026-11-05",
+      "date_retour_prevue": "2026-11-19",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 18,
+      "code": "OUT-003",
+      "matricule": "X26-0170",
+      "emprunteur": "Gaby Fictive",
+      "date_pret": "2026-11-06",
+      "date_retour_prevue": "2026-11-09",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 19,
+      "code": "ARD-006",
+      "matricule": "X26-0195",
+      "emprunteur": "Inès Modèle",
+      "date_pret": "2026-11-12",
+      "date_retour_prevue": "2026-11-26",
+      "rendu": true,
+      "date_rendu": "2026-11-25"
+    },
+    {
+      "id": 20,
+      "code": "CAB-003",
+      "matricule": "X26-0195",
+      "emprunteur": "Inès Modèle",
+      "date_pret": "2026-11-12",
+      "date_retour_prevue": "2026-11-19",
+      "rendu": true,
+      "date_rendu": "2026-11-19"
+    },
+    {
+      "id": 21,
+      "code": "OUT-001",
+      "matricule": "X26-0199",
+      "emprunteur": "Jules Essai",
+      "date_pret": "2026-11-13",
+      "date_retour_prevue": "2026-11-16",
+      "rendu": true,
+      "date_rendu": "2026-11-16"
+    },
+    {
+      "id": 22,
+      "code": "CAP-003",
+      "matricule": "X26-0123",
+      "emprunteur": "Chloé Démo",
+      "date_pret": "2026-11-23",
+      "date_retour_prevue": "2026-12-07",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 23,
+      "code": "CAB-006",
+      "matricule": "X26-0188",
+      "emprunteur": "Hugo Pseudo",
+      "date_pret": "2026-11-24",
+      "date_retour_prevue": "2026-12-01",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 24,
+      "code": "ARD-001",
+      "matricule": "X26-0195",
+      "emprunteur": "Inès Modèle",
+      "date_pret": "2026-11-26",
+      "date_retour_prevue": "2026-12-10",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 25,
+      "code": "CAB-001",
+      "matricule": "X26-0101",
+      "emprunteur": "Ada Exemple",
+      "date_pret": "2026-11-27",
+      "date_retour_prevue": "2026-12-04",
+      "rendu": false,
+      "date_rendu": null
+    },
+    {
+      "id": 26,
+      "code": "OUT-001",
+      "matricule": "X26-0142",
+      "emprunteur": "Dan Testeur",
+      "date_pret": "2026-11-27",
+      "date_retour_prevue": "2026-11-30",
+      "rendu": false,
+      "date_rendu": null
+    }
+  ]
+}
