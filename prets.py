@@ -1,7 +1,5 @@
 """Fonctions liées aux prêts."""
 
-from datetime import timedelta
-
 import dates
 import materiel
 
@@ -79,22 +77,4 @@ def prets_d_un_etudiant(liste_prets, matricule):
     for pret in liste_prets:
         if pret["matricule"] == matricule:
             resultat.append(pret)
-    return resultat
-
-
-def prets_en_retard(liste_prets, aujourd_hui):
-    """Renvoie les prêts non rendus dont la date de retour est dépassée."""
-    resultat = []
-    for pret in liste_prets:
-        if pret["rendu"]:
-            continue
-        date_retour = dates.texte_vers_date(pret["date_retour_prevue"])
-        while not dates.est_jour_ouvrable(date_retour):
-            date_retour = date_retour + timedelta(days=1)
-        jour = date_retour + timedelta(days=1)
-        while jour <= aujourd_hui:
-            if dates.est_jour_ouvrable(jour):
-                resultat.append(pret)
-                break
-            jour = jour + timedelta(days=1)
     return resultat

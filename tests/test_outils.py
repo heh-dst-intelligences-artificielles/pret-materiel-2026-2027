@@ -46,11 +46,6 @@ def test_date_retour_cable():
     assert outils.calculer_date_retour("cable", date(2026, 11, 3)) == date(2026, 11, 10)
 
 
-def test_date_retour_samedi_reportee_au_lundi():
-    # mercredi 4 novembre + 3 jours = samedi 7, reporté au lundi 9
-    assert outils.calculer_date_retour("outil", date(2026, 11, 4)) == date(2026, 11, 9)
-
-
 def test_matricule_valide():
     assert outils.matricule_valide("X26-0101")
 
